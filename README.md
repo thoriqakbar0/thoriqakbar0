@@ -1,28 +1,47 @@
-# Hi, I’m Thoriq 👋
+# Thoriq Akbar
 
-I build AI products at [Pandai](https://pandai.org). I write about building agents and software at [ta-0.com](https://ta-0.com).
+I work on [P&AI](https://github.com/p-n-ai/pai-bot), an open-source tutor
+for students in Malaysia and Brunei, at [Pandai](https://pandai.org). We’ve
+piloted it in six schools. One of the things I’m interested in is what to
+say to a student who’s just written ½ + ⅓ = ⅖. I’m tempted to ask how
+they managed to start with half a pizza, add a slice and end up with less
+than half.
 
-## Current Projects
+I also help run Difabis, a café in Mojokerto, with 15 Deaf colleagues.
+There’s a bit more about me, including [how I got into music](https://ta-0.com/blog/i-make-music-and-software),
+on [my website](https://ta-0.com).
 
-### AI Products & Experiments
+## Software
 
-- 🔒 **[Redakt](https://redakt.ta-0.com/)** - 2.4 million learned weights power an offline CLI for redacting secrets and personal information.
-- 🧪 **[WSM](https://wsm.ta-0.com)** - Edit model weights in Python, compare evaluations, and save checkpoints.
-- 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** - An open-source tutor that starts practice over chat, tracks mastery, and schedules review.
-- 🔑 **[gateway](https://gateway.ta-0.com)** - Call models and tools with one API key and one prepaid balance.
+There are two browser projects here which are easy to confuse.
+[Agent Lite](https://github.com/thoriqakbar0/agent-lite) is a fork of
+`agent-browser` for driving Firefox via Camofox. In
+[browser.jr](https://browserjr.ta-0.com) I’m having a go at the browser
+engine itself.
 
-### Agent Interfaces & Runtimes
+Similarly, if you’ve come here looking for the little shell command for
+getting into a Git worktree (or making one if necessary), it’s
+[Monkey](https://github.com/thoriqakbar0/monkey). The Mac application in
+which I keep the correspondence with Prime Agent concerning the contents
+of each of these directories is [Ernie](https://ernie.ta-0.com).
 
-- 🖥️ **[Ernie](https://ernie.ta-0.com)** - An alpha desktop app for Prime Agent that explores how agents can shape the interface you work in.
-- 🌐 **[browser.jr](https://browserjr.ta-0.com)** - An early browser engine built around agents.
-- 🌱 **[Garden](https://garden.ta-0.com)** - Run Eve-compatible agents on your own infrastructure with Go.
-- 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** - An `agent-browser` fork that brings its CLI workflow to Firefox through Camofox.
+I’ve been experimenting with having a coding agent make alterations to
+the weights of a language model. For an example of what’s involved in
+reviewing one of these changes see [Weight Space Mods](https://wsm.ta-0.com).
+The edits are ordinary Python programs which I can run again on a fresh
+copy of the original checkpoint.
 
-### Developer Tools
+[Redakt](https://redakt.ta-0.com/) is what I use locally to edit things
+like database logs before pasting them into a chat. I’m particularly fond
+of being able to tell from the result that I used the same password on
+two occasions without disclosing the password on either occasion.
 
-- 📜 **[Skills](https://github.com/thoriqakbar0/skills)** - Reusable instructions for the workflows I run with coding agents.
-- 🐒 **[Monkey](https://github.com/thoriqakbar0/monkey)** - Create and switch between Git worktrees with one shell command.
+For trying out models and tools I use [gateway](https://gateway.ta-0.com)
+so as to avoid leaving small amounts of money in a dozen different accounts.
+I’ve archived [Ship LLM](https://github.com/thoriqakbar0/ship-llm), an
+earlier attempt at making calls to a model look like Python function calls.
 
-### Archived
-
-- 🚢 **[Ship LLM](https://github.com/thoriqakbar0/ship-llm)** - Call LLMs like Python functions.
+[Garden](https://garden.ta-0.com) is my setup for running Eve-compatible
+agents on my own machines in Go. The instructions I find myself giving
+coding agents more than once tend to end up in
+[Skills](https://github.com/thoriqakbar0/skills).
