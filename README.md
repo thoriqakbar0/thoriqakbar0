@@ -1,13 +1,11 @@
 # Thoriq Akbar
 
-What do I say to a student who’s just written ½ + ⅓ = ⅖?
-
-I’m tempted to ask how they managed to start with half a pizza, add a slice
-and end up with less than half.
-
-This is the sort of thing I work on at [Pandai](https://pandai.org).
-We’ve been trying out [P&AI](https://github.com/p-n-ai/pai-bot), an
-open-source tutor for students in Malaysia and Brunei, in six schools.
+I work on [P&AI](https://github.com/p-n-ai/pai-bot), an open-source tutor
+for students in Malaysia and Brunei, at [Pandai](https://pandai.org). We’ve
+piloted it in six schools. One of the things I’m interested in is what to
+say to a student who’s just written ½ + ⅓ = ⅖. I’m tempted to ask how
+they managed to start with half a pizza, add a slice and end up with less
+than half.
 
 I also help run Difabis, a café in Mojokerto, with 15 Deaf colleagues.
 There’s a bit more about me, including [how I got into music](https://ta-0.com/blog/i-make-music-and-software),
