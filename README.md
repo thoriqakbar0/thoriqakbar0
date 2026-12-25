@@ -4,10 +4,13 @@ AI engineer at [Pandai](https://pandai.org). I came in to do SEO and ended up he
 
 I write about building agents and software at [ta-0.com](https://ta-0.com).
 
-## Projects
+## 📌 Pinned
 
-- 🧪 **[Weight Space Mods](https://wsm.ta-0.com/)** - code review for model weights
 - 🔒 **[Redakt](https://redakt.ta-0.com/)** - hide passwords without losing the clues
+- 🧪 **[Weight Space Mods](https://wsm.ta-0.com/)** - code review for model weights
+
+## More projects
+
 - 📖 **[Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)** - bedtime stories without the letter A
 - 🖥️ **[Ernie](https://ernie.ta-0.com/)** - a Mac workspace for coding agents (alpha)
 - 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** - an open-source tutor for Malaysian secondary students
