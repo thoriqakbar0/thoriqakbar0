@@ -1,6 +1,8 @@
 # Hi, I’m Thoriq 👋
 
-I build AI products at [Pandai](https://pandai.org). I write about building agents and software at [ta-0.com](https://ta-0.com).
+AI engineer at [Pandai](https://pandai.org). I came in to do SEO and ended up helping start the AI team.
+
+I write about building agents and software at [ta-0.com](https://ta-0.com).
 
 ## Current Projects
 
