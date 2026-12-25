@@ -4,27 +4,14 @@ AI engineer at [Pandai](https://pandai.org). I came in to do SEO and ended up he
 
 I write about building agents and software at [ta-0.com](https://ta-0.com).
 
-## Current Projects
+## Projects
 
-### AI Products & Experiments
-
-- 🔒 **[Redakt](https://redakt.ta-0.com/)** - 2.4 million learned weights power an offline CLI for redacting secrets and personal information.
-- 🧪 **[WSM](https://wsm.ta-0.com)** - Edit model weights in Python, compare evaluations, and save checkpoints.
-- 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** - An open-source tutor that starts practice over chat, tracks mastery, and schedules review.
-- 🔑 **[gateway](https://gateway.ta-0.com)** - Call models and tools with one API key and one prepaid balance.
-
-### Agent Interfaces & Runtimes
-
-- 🖥️ **[Ernie](https://ernie.ta-0.com)** - An alpha desktop app for Prime Agent that explores how agents can shape the interface you work in.
-- 🌐 **[browser.jr](https://browserjr.ta-0.com)** - An early browser engine built around agents.
-- 🌱 **[Garden](https://garden.ta-0.com)** - Run Eve-compatible agents on your own infrastructure with Go.
-- 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** - An `agent-browser` fork that brings its CLI workflow to Firefox through Camofox.
-
-### Developer Tools
-
-- 📜 **[Skills](https://github.com/thoriqakbar0/skills)** - Reusable instructions for the workflows I run with coding agents.
-- 🐒 **[Monkey](https://github.com/thoriqakbar0/monkey)** - Create and switch between Git worktrees with one shell command.
-
-### Archived
-
-- 🚢 **[Ship LLM](https://github.com/thoriqakbar0/ship-llm)** - Call LLMs like Python functions.
+- 🧪 **[Weight Space Mods](https://wsm.ta-0.com/)** - code review for model weights
+- 🔒 **[Redakt](https://redakt.ta-0.com/)** - hide passwords without losing the clues
+- 📖 **[Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)** - bedtime stories without the letter A
+- 🖥️ **[Ernie](https://ernie.ta-0.com/)** - a Mac workspace for coding agents (alpha)
+- 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** - an open-source tutor for Malaysian secondary students
+- 🌱 **[Garden](https://garden.ta-0.com/)** - how I run Eve on my own machines
+- 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** - a Firefox take on agent-browser (experimental)
+- 🐒 **[Monkey](https://github.com/thoriqakbar0/monkey)** - one command to switch Git worktrees (Mac only, experimental)
+- 🚢 **[Ship LLM](https://github.com/thoriqakbar0/ship-llm)** - typed LLM calls in Python (archived)
