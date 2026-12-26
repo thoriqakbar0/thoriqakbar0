@@ -12,7 +12,7 @@ I write about building agents and software at [ta-0.com](https://ta-0.com).
 ## More projects
 
 - 📖 **[Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)** teaches a tiny AI to tell stories without the letter A.
-- 🖥️ **[Ernie](https://ernie.ta-0.com/)** shows a coding agent’s subagents beside your chat (Mac, alpha).
+- 🖥️ **[Ernie](https://ernie.ta-0.com/)** is a desktop app for [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) that shows its subagents beside your chat (Mac, alpha).
 - 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** tutors Malaysian secondary students in chat apps (open source).
 - 🌱 **[Garden](https://garden.ta-0.com/)** runs [Eve](https://vercel.com/eve) agents on your own infrastructure.
 - 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** lets coding agents browse in Firefox, forked from [agent-browser](https://github.com/vercel-labs/agent-browser) (experimental).
