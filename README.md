@@ -11,6 +11,7 @@ I write about building agents and software at [ta-0.com](https://ta-0.com).
 
 ## More projects
 
+- 🛠️ **[ta-sdk](https://github.com/thoriqakbar0/ta-sdk)** lets you define an operation once in TypeScript and call it from a web app or an AI agent (experimental).
 - 📖 **[Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)** teaches a tiny AI to tell stories without the letter A.
 - 🖥️ **[Ernie](https://ernie.ta-0.com/)** is a desktop app for [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) that shows its subagents beside your chat (Mac, alpha).
 - 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** tutors Malaysian secondary students in chat apps (open source).
