@@ -6,7 +6,7 @@ I write about building agents and software at [ta-0.com](https://ta-0.com).
 
 ## 📌 Pinned
 
-- 🔒 **[Redakt](https://redakt.ta-0.com/)** replaces passwords in your logs with labels. The same password gets the same label, so you can still spot a repeat.
+- 🔒 **[Redakt](https://redakt.ta-0.com/)** replaces the passwords in a log with labels. The same password gets the same label, so you can still spot a repeat.
 - 🧪 **[Weight Space Mods](https://wsm.ta-0.com/)** lets you edit a model’s weights and undo the edit. I used it to get a message to my grandparent in polite Javanese.
 
 ## More projects
