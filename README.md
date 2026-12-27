@@ -25,6 +25,8 @@ I write about AI and software at [ta-0.com](https://ta-0.com).
 
 ## AI and research
 
+- [Hukum Indonesia Lean](https://github.com/thoriqakbar0/hukum-id-lean)
+  — Check the math behind Indonesian tax rules in Lean 4.
 - [Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)
   — Can a language model write a story without the letter A?
 - [P&AI](https://github.com/p-n-ai/pai-bot) — An open-source AI tutor for
