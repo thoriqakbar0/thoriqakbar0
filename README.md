@@ -1,23 +1,43 @@
-# Hi, I’m Thoriq 👋
+# Hi, I'm Thoriq
 
-AI engineer at [Pandai](https://pandai.org). I came in to do SEO and ended up helping start the AI team.
+AI engineer at [Pandai](https://pandai.org). I joined to do SEO and ended up
+helping start the AI team.
 
-I write about building agents and software at [ta-0.com](https://ta-0.com).
+I write about AI and software at [ta-0.com](https://ta-0.com).
 
-## 📌 Pinned
+## Pinned
 
-- 🔒 **[Redakt](https://redakt.ta-0.com/)** replaces the passwords in a log with labels. The same password gets the same label, so you can still spot a repeat.
-- 🧪 **[Weight Space Mods](https://wsm.ta-0.com/)** lets you edit a model’s weights and undo the edit. I used it to get a message to my grandparent in polite Javanese.
+- [Redakt](https://redakt.ta-0.com/) — Remove sensitive data from logs and
+  prompts locally. No uploads.
+- [Weight Space Mods](https://wsm.ta-0.com/) — Edit language model weights
+  directly without retraining.
 
-## More projects
+## Developer tools
 
-- 🛠️ **[ta-sdk](https://github.com/thoriqakbar0/ta-sdk)** lets you define an operation once in TypeScript and call it from a web app or an AI agent (experimental).
-- 📖 **[Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)** teaches a tiny AI to tell stories without the letter A.
-- 🖥️ **[Ernie](https://ernie.ta-0.com/)** is a desktop app for [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) that shows its subagents beside your chat (Mac, alpha).
-- 📚 **[P&AI](https://github.com/p-n-ai/pai-bot)** tutors Malaysian secondary students in chat apps (open source).
-- 🌱 **[Garden](https://garden.ta-0.com/)** runs [Eve](https://vercel.com/eve) agents on your own infrastructure.
-- 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** lets coding agents browse in Firefox, forked from [agent-browser](https://github.com/vercel-labs/agent-browser) (experimental).
-- 🐒 **[Monkey](https://github.com/thoriqakbar0/monkey)** creates or enters a branch’s worktree with `monkey feat/login` (Mac, experimental).
-- 💻 **[macjobs](https://github.com/thoriqakbar0/macjobs)** waits until your Mac has enough CPU and memory to run each build or test.
-- 📦 **[boxjobs](https://github.com/thoriqakbar0/boxjobs)** lets coding agents share a Linux server by limiting how much CPU and memory each job can use.
-- 🚢 **[Ship LLM](https://github.com/thoriqakbar0/ship-llm)** turns a Python function into one LLM call (archived).
+- [ta-sdk](https://github.com/thoriqakbar0/ta-sdk) — Build multi-tenant
+  TypeScript apps with shared APIs for humans and AI agents.
+- [Monkey](https://github.com/thoriqakbar0/monkey) — Create and switch Git
+  worktrees with one command on macOS.
+- [macjobs](https://github.com/thoriqakbar0/macjobs) — Queue heavy builds and
+  tests without overwhelming your Mac.
+- [boxjobs](https://github.com/thoriqakbar0/boxjobs) — Run multiple coding agents
+  on one Linux server with dedicated CPU cores and memory limits per job.
+
+## AI and research
+
+- [Tiny No A](https://ta-0.com/blog/i-tried-removing-one-sound-from-a-tiny-ai/)
+  — Can a language model write a story without the letter A?
+- [P&AI](https://github.com/p-n-ai/pai-bot) — An open-source AI tutor for
+  Malaysia's secondary school curriculum.
+- [Garden](https://garden.ta-0.com/) — Run [Eve](https://vercel.com/eve) agents
+  on your own infrastructure.
+- [Agent Lite](https://github.com/thoriqakbar0/agent-lite) — Browser automation
+  for AI agents using headless Firefox. Forked from
+  [agent-browser](https://github.com/vercel-labs/agent-browser).
+
+## Archived
+
+- [Ernie](https://ernie.ta-0.com/) — A macOS desktop app for
+  [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent).
+- [Ship LLM](https://github.com/thoriqakbar0/ship-llm) — Define typed LLM calls
+  with Python decorators.
