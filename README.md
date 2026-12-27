@@ -18,4 +18,6 @@ I write about building agents and software at [ta-0.com](https://ta-0.com).
 - 🌱 **[Garden](https://garden.ta-0.com/)** runs [Eve](https://vercel.com/eve) agents on your own infrastructure.
 - 🦊 **[Agent Lite](https://github.com/thoriqakbar0/agent-lite)** lets coding agents browse in Firefox, forked from [agent-browser](https://github.com/vercel-labs/agent-browser) (experimental).
 - 🐒 **[Monkey](https://github.com/thoriqakbar0/monkey)** creates or enters a branch’s worktree with `monkey feat/login` (Mac, experimental).
+- 💻 **[macjobs](https://github.com/thoriqakbar0/macjobs)** waits until your Mac has enough CPU and memory to run each build or test.
+- 📦 **[boxjobs](https://github.com/thoriqakbar0/boxjobs)** lets coding agents share a Linux server by limiting how much CPU and memory each job can use.
 - 🚢 **[Ship LLM](https://github.com/thoriqakbar0/ship-llm)** turns a Python function into one LLM call (archived).
